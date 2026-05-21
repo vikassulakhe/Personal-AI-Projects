@@ -1,4 +1,60 @@
-.env
+# ==============================
+# Virtual Environment
+# ==============================
+venv/
 .venv/
+env/
+ENV/
+
+# ==============================
+# Environment & Secrets
+# ==============================
+.env
+.env.*
+env.txt
+*.key
+*.pem
+
+# ==============================
+# Python Cache
+# ==============================
 __pycache__/
-*.pyc
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# ==============================
+# Distribution / Build
+# ==============================
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+
+# ==============================
+# Testing
+# ==============================
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
+
+# ==============================
+# Jupyter Notebooks
+# ==============================
+.ipynb_checkpoints/
+
+# ==============================
+# macOS
+# ==============================
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ==============================
+# VS Code
+# ==============================
+.vscode/
+*.code-workspace

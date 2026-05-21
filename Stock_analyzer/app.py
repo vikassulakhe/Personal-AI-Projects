@@ -19,6 +19,17 @@ ticker = st.text_input("Enter Stock (e.g. TCS.NS)")
 if ticker:
     stock = get_stock(ticker)
 
+    # Validate that the resolved ticker actually has market data
+    try:
+        _validation_hist = stock.history(period='5d')
+        _stock_valid = _validation_hist is not None and not _validation_hist.empty
+    except Exception:
+        _stock_valid = False
+
+    if not _stock_valid:
+        st.error(f"❌ No stock data found for **'{ticker}'**. Please enter a valid ticker symbol (e.g. `AAPL`, `TCS.NS`, `RELIANCE.NS`).")
+        st.stop()
+
     ratios = get_financial_ratios(stock)
     growth = get_quarterly_growth(stock)
     tech = get_technicals(stock)

@@ -1,15 +1,26 @@
 # ==============================
 # requirements.txt
 # ==============================
-yfinance
-pandas
-numpy
-ta
-streamlit
-openai
-python-dotenv
-requests
-beautifulsoup4
-transformers torch
-vaderSentiment
-textblob
+yfinance>=1.3.0
+pandas>=3.0.3
+numpy>=2.4.6
+ta>=0.11.0
+streamlit>=1.57.0
+openai>=2.37.0
+python-dotenv>=1.2.2
+requests>=2.34.2
+beautifulsoup4>=4.14.3
+textblob>=0.20.0
+
+# Optional: VADER sentiment backend (set SENTIMENT_BACKEND=vader to use)
+# vaderSentiment>=3.3.2
+
+# Optional: faster Streamlit file-watching
+# watchdog>=6.0.0
+
+# Optional: VADER sentiment backend
+# vaderSentiment>=3.3.2
+
+# Optional: FinBERT (finance-tuned transformer for sentiment)
+# transformers>=4.41.0
+# torch>=2.3.0

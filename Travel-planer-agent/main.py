@@ -13,9 +13,9 @@ import sys
 from travel_planner_module import plan_trip
 
 DEFAULT_SAMPLE = """
-I want to plan a romantic trip to Paris for 3 people from June 15-22, 2024.
+I want to plan a romantic trip to Paris for 2 people from June 15-22, 2026.
 Our budget is $3000. We love museums, local cuisine, and historic sites.
-We're departing from New York.
+We're departing from India.
 """
 
 def main(argv: list[str] | None= None) -> int:

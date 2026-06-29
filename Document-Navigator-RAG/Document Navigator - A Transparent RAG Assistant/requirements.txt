@@ -1,0 +1,18 @@
+# Core RAG pipeline
+pypdf>=4.2.0
+pdfminer.six>=20231228
+sentence-transformers>=2.6.0
+chromadb>=0.5.0
+rank-bm25>=0.2.2
+
+# Answer synthesis (optional; extractive fallback works without an API key)
+openai>=1.30.0
+python-dotenv>=1.0.0
+
+# Demo UI
+streamlit>=1.34.0
+
+# Data / evaluation / plotting
+pandas>=2.0.0
+numpy>=1.24.0
+matplotlib>=3.7.0

@@ -1,0 +1,15 @@
+[theme]
+base = "light"
+primaryColor = "#4f46e5"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f5f6fb"
+textColor = "#1f2430"
+font = "sans serif"
+
+# The default file watcher crawls every imported module to decide what to
+# hot-reload. transformers lazily imports dozens of torchvision-based image
+# processors we don't use, so that crawl spams the console with harmless
+# "ModuleNotFoundError: torchvision" tracebacks. "none" silences them.
+# Re-run `streamlit run app.py` (or press "R" in the app) to reload after edits.
+[server]
+fileWatcherType = "none"
